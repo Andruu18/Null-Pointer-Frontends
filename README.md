@@ -47,6 +47,13 @@ export default defineConfig([
 
 ```
 
+## Authentication API
+
+The login and registration screens expect the Express API at `http://localhost:3000`.
+To use a different address, copy `.env.example` to `.env.local` and set `VITE_API_URL`.
+The frontend uses `POST /auth/register`, `POST /auth/login`, and `GET /auth/me`.
+The JWT is kept in `sessionStorage` and removed when the user signs out.
+
 You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
 
 ```js
